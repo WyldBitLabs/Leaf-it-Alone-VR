@@ -4,17 +4,29 @@
 
 [**VR-Mod herunterladen**](https://github.com/WyldBitLabs/Leaf-it-Alone-VR/releases/tag/v0.5.2) · [Spiel auf Steam](https://store.steampowered.com/app/3981100/) · [Installation](#installation) · [Touch-Steuerung](#touch-steuerung)
 
-Schau dich im Garten um, während du den Laubbläser mit der rechten Hand auf einen Haufen richtest. Im Schloss sortierst du Blütenblätter in Schalen, löst Rätsel auf räumlichen Spielbrettern und zielst mit der Armbrust.
-
 | Garten | Blütenblätter | Armbrust |
 |:---:|:---:|:---:|
 | [![Laubbläser im Garten](garden.png)](garden.png) | [![Rotes Blütenblatt über der passenden Schale](petals.png)](petals.png) | [![Zielen auf eine Scheibe im Schloss](crossbow.png)](crossbow.png) |
 
 *Die Aufnahmen zeigen jeweils ein Auge. Zum Vergrößern auf ein Bild klicken.*
 
+## Features
+
+- **Minispiele in 3D.** Vier Minispiele im Schloss wurden eigens für VR angepasst. Mit dem Controller sortierst du Blütenblätter in Schalen, deckst Memory-Karten auf, verschiebst Steine im Schiebepuzzle und setzt das Mosaik zusammen.
+- **Armbrust.** Am Schießstand im Schloss zielst du mit der rechten Hand. Wie lange du die Sehne spannst, beeinflusst die Flugbahn des Bolzens.
+- **Bewegungssteuerung.** Sammle Laub von Hand oder führe Rechen und Laubbläser mit dem rechten Controller. Dabei kannst du dich frei umsehen.
+- **VR-Einstellungen.** Wähle zwischen stufenloser und schrittweiser Drehung, passe Handschuhe und Zeiger an und blende einzelne HUD-Anzeigen ein oder aus.
+
+## Updates
+
+**0.5.2**
+
+- An Pfosten und unter Regalen folgt der Zeiger deiner Hand genauer. Die eigene Spielfigur und unsichtbare Sperrflächen lenken ihn beim Sammeln nicht mehr ab.
+- Der Handschuh bleibt am Controller ausgerichtet, wenn der Zeiger einer Kante folgt.
+
 ## Installation
 
-Du brauchst die Steam-Version von **Leaf it Alone** (v1.1.12, Build `26893186`), eine PC-VR-Brille, eine aktive OpenXR-Laufzeit und getrackte Controller. Die Tastenbelegung unten bezieht sich auf Quest Touch.
+Du brauchst die Steam-Version von **Leaf it Alone** (v1.1.12), eine PC-VR-Brille, eine aktive OpenXR-Laufzeit und getrackte Controller. Die Tastenbelegung unten bezieht sich auf Quest Touch.
 
 1. Schließe das Spiel. Klicke in Steam mit der rechten Maustaste auf **Leaf it Alone → Verwalten → Lokale Dateien durchsuchen**.
 2. Lade unter [Release → Assets](https://github.com/WyldBitLabs/Leaf-it-Alone-VR/releases/tag/v0.5.2) die Datei **LeafItAloneVR-0.5.2-Windows-x64.zip** herunter. Die automatisch erzeugten *Source code*-Archive von GitHub enthalten die Projektseite und Bilder.
@@ -33,26 +45,18 @@ Du brauchst die Steam-Version von **Leaf it Alone** (v1.1.12, Build `26893186`),
 | Sack leeren | Auf die Tonne zielen und den rechten Trigger halten, bis der Zähler auf null steht |
 | Vollen Sack zubinden | Nach Freischaltung den linken Trigger halten |
 | Ducken / Tagebuch | X nach Freischaltung / Y |
+| Blütenblätter / Mosaik | Rechten Trigger zum Greifen halten und bei grünem Ring loslassen |
+| Memory / Schiebepuzzle | Auf eine Karte oder einen Stein zeigen und den rechten Trigger kurz drücken |
+| Spielbrett verlassen | B |
+| Armbrust | Rechten Trigger zum Spannen halten und zum Schießen loslassen |
 | Pause | Linker Griff |
 | Menüs bedienen | Mit dem linken Stick wählen, mit A oder rechtem Trigger bestätigen, mit B zurück |
 
 **Zeiger ausrichten** – Schau auf eine etwa zwei Meter entfernte Stelle und zeige gleichzeitig darauf. Halte nur den rechten Stick eine Sekunde lang gedrückt. F5 setzt die Ausrichtung zurück.
 
-**VR-Einstellungen** – Drücke in der Pause X, um die Einstellungen zu öffnen und zwischen den Reitern zu wechseln. Wähle mit dem linken Stick nach oben oder unten einen Eintrag und ändere ihn mit links oder rechts. Halte Y für die Vorschau. Mit B kommst du zurück. Du kannst Drehung, Augenhöhe, Renderauflösung, Handschuhe, Zeiger und einzelne HUD-Anzeigen anpassen.
+**VR-Einstellungen** – Drücke in der Pause X, um die Einstellungen zu öffnen und zwischen den Reitern zu wechseln. Wähle mit dem linken Stick nach oben oder unten einen Eintrag und ändere ihn mit links oder rechts. Halte Y für die Vorschau. Mit B kommst du zurück. Hier kannst du auch Augenhöhe und Renderauflösung anpassen.
 
-## Blätter in engen Ecken
-
-[![Blätter neben dem Bücherregal in der Schlossbibliothek](library.png)](library.png)
-
-In 0.5.2 ignoriert der Strahl der freien Hand die unsichtbare Begrenzung der eigenen Spielfigur und Sperrflächen für abprallende Objekte. Ziele nach unten auf die Blätter an der Rückwand und zieh den Punkt zu dir. Der Strahl folgt den Außenkanten von Pfosten und reicht unter Regale, wenn der Weg zum Boden frei ist. Die Kaufhilfe für Rechen und Laubbläser im Schuppen bleibt davon unabhängig.
-
-## Minispiele im Schloss
-
-- **Blütenblätter und Mosaik** – Halte den rechten Trigger, bewege das Blatt zur passenden Schale oder das Teil an seinen Platz und lass los, sobald der Ring grün wird.
-- **Memory und Schiebepuzzle** – Drücke den rechten Trigger kurz, um eine Karte aufzudecken oder einen Stein neben der Lücke zu verschieben. Mit B verlässt du das Brett.
-- **Armbrust** – Ziele mit dem rechten Controller. Halte den rechten Trigger zum Spannen und lass ihn zum Schießen los. Spannzeit und Schwerkraft beeinflussen die Flugbahn.
-
-## Update, Monitorbetrieb und Deinstallation
+## Aktualisierung, Monitorbetrieb und Deinstallation
 
 Schließe zuerst das Spiel. Behalte `LeafVR/VR-Settings.json` und `LeafVR/LeafVR-aim.txt`, wenn du Einstellungen und Kalibrierung übernehmen möchtest. Nimm vor dem Entpacken der neuen Version nur die Dateien der bisherigen Mod aus dem Spielordner. Lass fremde Dateien unberührt. Falls du noch den Starter von 0.1.x verwendet hast, entferne die alte VR-Startzeile in Steam und behalte deine übrigen Optionen.
 
