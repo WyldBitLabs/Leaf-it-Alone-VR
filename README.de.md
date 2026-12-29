@@ -12,17 +12,20 @@
 
 ## Features
 
-- **Minispiele in 3D.** Vier Minispiele im Schloss wurden eigens für VR angepasst. Mit dem Controller sortierst du Blütenblätter in Schalen, deckst Memory-Karten auf, verschiebst Steine im Schiebepuzzle und setzt das Mosaik zusammen.
-- **Armbrust.** Am Schießstand im Schloss zielst du mit der rechten Hand. Wie lange du die Sehne spannst, beeinflusst die Flugbahn des Bolzens.
-- **Bewegungssteuerung.** Sammle Laub von Hand oder führe Rechen und Laubbläser mit dem rechten Controller. Dabei kannst du dich frei umsehen.
-- **VR-Einstellungen.** Wähle zwischen stufenloser und schrittweiser Drehung, passe Handschuhe und Zeiger an und blende einzelne HUD-Anzeigen ein oder aus.
+- **Minispiele in 3D.** Blütensortieren, Memory, Schiebepuzzle und Mosaik sind eigens für VR angepasst.
+- **Bewegliche Hände.** Beide Handschuhe folgen den Controllern, die Finger reagieren auf Trigger und Griff. Die Werkzeughand lässt sich ausblenden.
+- **Freier Blick.** Führe Rechen, Laubbläser und Armbrust mit rechts, während du dich umsiehst.
+- **Zielhilfe.** Farbige Markierungen helfen beim Sammeln. Im Schuppen lassen sich Werkzeuge zum Kauf leichter anvisieren.
+- **VR-Menü.** Passe Bewegung, Handhaltung, Zeiger und einzelne HUD-Anzeigen im Spiel an.
 
 ## Updates
 
-**0.5.2**
-
-- An Pfosten und unter Regalen folgt der Zeiger deiner Hand genauer. Die eigene Spielfigur und unsichtbare Sperrflächen lenken ihn beim Sammeln nicht mehr ab.
-- Der Handschuh bleibt am Controller ausgerichtet, wenn der Zeiger einer Kante folgt.
+- **0.5.2** – Präziseres Sammeln an Kanten und unter Regalen. Der Handschuh bleibt am Controller ausgerichtet.
+- **0.5.1** – Eine Ursache für Bildsprünge bei Kopfbewegungen im Menü und im Spiel behoben.
+- **0.4.0–0.5.0** – Vier Minispiele auf 3D umgestellt und die Armbrust samt Zielpunkt in VR sichtbar gemacht.
+- **0.3.x** – VR-Menü mit Vorschau, HUD-Schalter und Hinweise zum Leeren und Zubinden ergänzt. Werkzeuggriffe und Augenhöhe nach dem Ducken korrigiert.
+- **0.2.x** – Direkten Steam-Start, neue Handschuhe mit Fingeranimationen und die Zielhilfe im Schuppen eingeführt.
+- **0.1.x** – Start mit Stereo-VR, Kopftracking und Touch-Steuerung. In 0.1.1 kamen die linke und rechte Hand sowie ein kalibrierbarer Zielstrahl dazu.
 
 ## Installation
 
@@ -40,6 +43,7 @@ Du brauchst die Steam-Version von **Leaf it Alone** (v1.1.12), eine PC-VR-Brille
 | Gehen / Drehen | Linker Stick / rechter Stick |
 | Zentrieren | Beide Sticks gleichzeitig drücken |
 | Blätter sammeln | Rechts zielen und bei markierten Blättern den rechten Trigger kurz drücken |
+| Werkzeug im Schuppen ansehen | Bei goldenem Ring den rechten Trigger kurz drücken. Mit B zurück |
 | Werkzeug wechseln | Rechter Griff |
 | Rechen / Laubbläser | Rechten Trigger halten und Werkzeug bewegen |
 | Sack leeren | Auf die Tonne zielen und den rechten Trigger halten, bis der Zähler auf null steht |

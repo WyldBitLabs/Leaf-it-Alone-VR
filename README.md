@@ -12,17 +12,20 @@
 
 ## Features
 
-- **3D minigames.** The castle’s petal sorting, Memory, sliding puzzle and mosaic have been adapted for VR. Use your controller to move petals into bowls, flip cards, slide tiles and place mosaic pieces.
-- **Crossbow.** Aim with your right hand at the castle shooting range. How long you draw the string affects the bolt’s flight.
-- **Motion controls.** Collect leaves by hand or guide the rake and blower with your right controller while looking around freely.
-- **VR settings.** Choose smooth or snap turning, adjust your gloves and pointer, and show or hide individual HUD elements.
+- **3D minigames.** Petal sorting, Memory, the sliding puzzle and mosaics have all been adapted for VR.
+- **Animated hands.** Both gloves follow your controllers. Fingers respond to the trigger and grip. You can hide the hand holding a tool.
+- **Free look.** Control the rake, leaf blower and crossbow with your right hand while looking around.
+- **Aim assist.** Color cues help you collect leaves. Tools in the shed are easier to target before buying.
+- **VR menu.** Customize movement, hand position, the pointer and individual HUD elements in the game.
 
 ## Updates
 
-**0.5.2**
-
-- The pointer follows your hand more closely along posts and under shelves. Invisible barriers and your character’s body no longer pull it away from the leaves.
-- Your glove stays aligned with the controller when the pointer follows an edge.
+- **0.5.2** – Improved pointer accuracy along edges and under shelves. The glove stays aligned with your controller.
+- **0.5.1** – Fixed a cause of visual stutter during head movements in menus and in the game.
+- **0.4.0–0.5.0** – Converted four minigames to 3D and added a visible crossbow with an aiming dot in VR.
+- **0.3.x** – Added a VR menu with live preview, HUD toggles and prompts for emptying and tying bags. Adjusted tool grips and fixed eye height after crouching.
+- **0.2.x** – Added direct Steam launch, new gloves with animated fingers and aim assist in the shed.
+- **0.1.x** – Started with stereo VR, head tracking and Touch controls. Version 0.1.1 added visible left and right hands and a pointer you can calibrate.
 
 ## Installation
 
@@ -40,6 +43,7 @@ You need the Steam version of **Leaf it Alone** (v1.1.12), a PC VR headset, an a
 | Walk / turn | Left stick / right stick |
 | Recenter | Click both sticks together |
 | Collect leaves | Point with the right hand and tap the right trigger when leaves light up |
+| Inspect a tool in the shed | Tap the right trigger when the ring turns gold. Press B to go back |
 | Switch tools | Right grip |
 | Rake / blow | Hold the right trigger and move the tool |
 | Empty the bag | Aim at the bin and hold the right trigger until the counter reaches zero |
